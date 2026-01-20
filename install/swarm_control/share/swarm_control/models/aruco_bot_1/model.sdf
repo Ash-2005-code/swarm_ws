@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<sdf version="1.5">
+  <model name="aruco_bot_1">
+    <include>
+      <uri>model://turtlebot3_waffle_pi</uri>
+    </include>
+
+    <link name="marker_link">
+      <pose>-0.064 0 0.141 0 0 0</pose> 
+      
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.15 0.15 0.001</size> 
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_visual_marker_1_pad/materials/scripts</uri>
+            <uri>model://aruco_visual_marker_1_pad/materials/textures</uri>
+            <name>ArucoVisualMarker1/Marker</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+
+    <joint name="marker_joint" type="fixed">
+      <parent>turtlebot3_waffle_pi::base_link</parent>
+      <child>marker_link</child>
+    </joint>
+  </model>
+</sdf>

@@ -1,0 +1,22 @@
+<?xml version='1.0'?>
+<sdf version='1.5'>
+  <model name='aruco_visual_marker_2_pad'>
+    <static>1</static>
+    <link name='marker_pad_large'>
+      <visual name='visual'>
+        <geometry>
+          <box>
+            <size>0.15 0.15 1e-5</size> 
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://aruco_visual_marker_2_pad/materials/scripts</uri>
+            <uri>model://aruco_visual_marker_2_pad/materials/textures</uri>
+            <name>ArucoVisualMarker2/Num</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

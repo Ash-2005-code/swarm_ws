@@ -1,0 +1,187 @@
+running egg_info
+creating ../../build/swarm_control/swarm_control.egg-info
+writing ../../build/swarm_control/swarm_control.egg-info/PKG-INFO
+writing dependency_links to ../../build/swarm_control/swarm_control.egg-info/dependency_links.txt
+writing entry points to ../../build/swarm_control/swarm_control.egg-info/entry_points.txt
+writing requirements to ../../build/swarm_control/swarm_control.egg-info/requires.txt
+writing top-level names to ../../build/swarm_control/swarm_control.egg-info/top_level.txt
+writing manifest file '../../build/swarm_control/swarm_control.egg-info/SOURCES.txt'
+reading manifest file '../../build/swarm_control/swarm_control.egg-info/SOURCES.txt'
+writing manifest file '../../build/swarm_control/swarm_control.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ash/swarm_ws/build/swarm_control/build
+creating /home/ash/swarm_ws/build/swarm_control/build/lib
+creating /home/ash/swarm_ws/build/swarm_control/build/lib/swarm_control
+copying swarm_control/__init__.py -> /home/ash/swarm_ws/build/swarm_control/build/lib/swarm_control
+copying swarm_control/global_tracker.py -> /home/ash/swarm_ws/build/swarm_control/build/lib/swarm_control
+running install
+running install_lib
+creating /home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages/swarm_control
+copying /home/ash/swarm_ws/build/swarm_control/build/lib/swarm_control/__init__.py -> /home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages/swarm_control
+copying /home/ash/swarm_ws/build/swarm_control/build/lib/swarm_control/global_tracker.py -> /home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages/swarm_control
+byte-compiling /home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages/swarm_control/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages/swarm_control/global_tracker.py to global_tracker.cpython-310.pyc
+running install_data
+creating /home/ash/swarm_ws/install/swarm_control/share/ament_index
+creating /home/ash/swarm_ws/install/swarm_control/share/ament_index/resource_index
+creating /home/ash/swarm_ws/install/swarm_control/share/ament_index/resource_index/packages
+copying resource/swarm_control -> /home/ash/swarm_ws/install/swarm_control/share/ament_index/resource_index/packages
+copying package.xml -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/launch
+copying launch/swarm_launch.py -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/launch
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/worlds
+copying worlds/closed_room.world -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/worlds
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_bot_0
+copying models/aruco_bot_0/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_bot_0
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad
+copying models/aruco_visual_marker_4_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad
+copying models/aruco_visual_marker_4_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad/materials/textures
+copying models/aruco_visual_marker_4_pad/materials/textures/aruco_mark_4.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad/materials/textures
+copying models/aruco_visual_marker_4_pad/materials/textures/aruco_mark_4_num.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad/materials/textures
+copying models/aruco_visual_marker_4_pad/materials/textures/aruco_mark_4_num.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad/materials/scripts
+copying models/aruco_visual_marker_4_pad/materials/scripts/aruco_visual_marker_4_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad/materials/scripts
+copying models/aruco_visual_marker_4_pad/materials/scripts/aruco_visual_marker_4_num.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4_pad/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad
+copying models/aruco_visual_marker_7_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad
+copying models/aruco_visual_marker_7_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad/materials/textures
+copying models/aruco_visual_marker_7_pad/materials/textures/aruco_mark_7_num.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad/materials/textures
+copying models/aruco_visual_marker_7_pad/materials/textures/aruco_mark_7.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad/materials/textures
+copying models/aruco_visual_marker_7_pad/materials/textures/aruco_mark_7_num.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad/materials/scripts
+copying models/aruco_visual_marker_7_pad/materials/scripts/aruco_visual_marker_7_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad/materials/scripts
+copying models/aruco_visual_marker_7_pad/materials/scripts/aruco_visual_marker_7_num.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7_pad/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad
+copying models/aruco_visual_marker_3_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad
+copying models/aruco_visual_marker_3_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad/materials/textures
+copying models/aruco_visual_marker_3_pad/materials/textures/aruco_mark_3_num.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad/materials/textures
+copying models/aruco_visual_marker_3_pad/materials/textures/aruco_mark_3.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad/materials/textures
+copying models/aruco_visual_marker_3_pad/materials/textures/aruco_mark_3_num.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad/materials/scripts
+copying models/aruco_visual_marker_3_pad/materials/scripts/aruco_visual_marker_3_num.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad/materials/scripts
+copying models/aruco_visual_marker_3_pad/materials/scripts/aruco_visual_marker_3_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3_pad/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_bot_1
+copying models/aruco_bot_1/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_bot_1
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7
+copying models/aruco_visual_marker_7/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7
+copying models/aruco_visual_marker_7/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7/materials/textures
+copying models/aruco_visual_marker_7/materials/textures/aruco_mark_7.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7/materials/scripts
+copying models/aruco_visual_marker_7/materials/scripts/aruco_visual_marker_7_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_7/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad
+copying models/aruco_visual_marker_5_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad
+copying models/aruco_visual_marker_5_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad/materials/textures
+copying models/aruco_visual_marker_5_pad/materials/textures/aruco_mark_5.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad/materials/textures
+copying models/aruco_visual_marker_5_pad/materials/textures/aruco_mark_5_num.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad/materials/textures
+copying models/aruco_visual_marker_5_pad/materials/textures/aruco_mark_5_num.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad/materials/scripts
+copying models/aruco_visual_marker_5_pad/materials/scripts/aruco_visual_marker_5_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad/materials/scripts
+copying models/aruco_visual_marker_5_pad/materials/scripts/aruco_visual_marker_5_num.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5_pad/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6
+copying models/aruco_visual_marker_6/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6
+copying models/aruco_visual_marker_6/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6/materials/textures
+copying models/aruco_visual_marker_6/materials/textures/aruco_mark_6.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6/materials/scripts
+copying models/aruco_visual_marker_6/materials/scripts/aruco_visual_marker_6_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad
+copying models/aruco_visual_marker_1_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad
+copying models/aruco_visual_marker_1_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials/textures
+copying models/aruco_visual_marker_1_pad/materials/textures/aruco_mark_1_num.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials/textures
+copying models/aruco_visual_marker_1_pad/materials/textures/aruco_mark_1_num.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials/textures
+copying models/aruco_visual_marker_1_pad/materials/textures/aruco_mark_1.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials/scripts
+copying models/aruco_visual_marker_1_pad/materials/scripts/aruco_visual_marker_1_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials/scripts
+copying models/aruco_visual_marker_1_pad/materials/scripts/aruco_visual_marker_1_num.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials/scripts
+copying models/aruco_visual_marker_1_pad/materials/scripts/marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_1_pad/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad
+copying models/aruco_visual_marker_2_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad
+copying models/aruco_visual_marker_2_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/textures
+copying models/aruco_visual_marker_2_pad/materials/textures/aruco_mark_2_num.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/textures
+copying models/aruco_visual_marker_2_pad/materials/textures/aruco_mark_2_num.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/textures
+copying models/aruco_visual_marker_2_pad/materials/textures/aruco_mark_2.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/scripts
+copying models/aruco_visual_marker_2_pad/materials/scripts/aruco_visual_marker_2_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/scripts
+copying models/aruco_visual_marker_2_pad/materials/scripts/aruco_visual_marker_2_num.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3
+copying models/aruco_visual_marker_3/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3
+copying models/aruco_visual_marker_3/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3/materials/textures
+copying models/aruco_visual_marker_3/materials/textures/aruco_mark_3.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3/materials/scripts
+copying models/aruco_visual_marker_3/materials/scripts/aruco_visual_marker_3_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_3/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2
+copying models/aruco_visual_marker_2/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2
+copying models/aruco_visual_marker_2/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2/materials/textures
+copying models/aruco_visual_marker_2/materials/textures/aruco_mark_2.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2/materials/scripts
+copying models/aruco_visual_marker_2/materials/scripts/aruco_visual_marker_2_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad
+copying models/aruco_visual_marker_0_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad
+copying models/aruco_visual_marker_0_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/textures
+copying models/aruco_visual_marker_0_pad/materials/textures/aruco_mark_0_num.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/textures
+copying models/aruco_visual_marker_0_pad/materials/textures/aruco_mark_0_num.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/textures
+copying models/aruco_visual_marker_0_pad/materials/textures/aruco_mark_0.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/textures
+copying models/aruco_visual_marker_0_pad/materials/textures/aruco_mark_0.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/scripts
+copying models/aruco_visual_marker_0_pad/materials/scripts/aruco_visual_marker_0_num.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/scripts
+copying models/aruco_visual_marker_0_pad/materials/scripts/marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/scripts
+copying models/aruco_visual_marker_0_pad/materials/scripts/aruco_visual_marker_0_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_0_pad/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad
+copying models/aruco_visual_marker_6_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad
+copying models/aruco_visual_marker_6_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad/materials/textures
+copying models/aruco_visual_marker_6_pad/materials/textures/aruco_mark_6_num.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad/materials/textures
+copying models/aruco_visual_marker_6_pad/materials/textures/aruco_mark_6_num.svg -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad/materials/textures
+copying models/aruco_visual_marker_6_pad/materials/textures/aruco_mark_6.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad/materials/scripts
+copying models/aruco_visual_marker_6_pad/materials/scripts/aruco_visual_marker_6_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad/materials/scripts
+copying models/aruco_visual_marker_6_pad/materials/scripts/aruco_visual_marker_6_num.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_6_pad/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5
+copying models/aruco_visual_marker_5/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5
+copying models/aruco_visual_marker_5/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5/materials/textures
+copying models/aruco_visual_marker_5/materials/textures/aruco_mark_5.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5/materials/scripts
+copying models/aruco_visual_marker_5/materials/scripts/aruco_visual_marker_5_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_5/materials/scripts
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_bot_2
+copying models/aruco_bot_2/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_bot_2
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4
+copying models/aruco_visual_marker_4/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4
+copying models/aruco_visual_marker_4/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4/materials
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4/materials/textures
+copying models/aruco_visual_marker_4/materials/textures/aruco_mark_4.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4/materials/textures
+creating /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4/materials/scripts
+copying models/aruco_visual_marker_4/materials/scripts/aruco_visual_marker_4_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_4/materials/scripts
+running install_egg_info
+Copying ../../build/swarm_control/swarm_control.egg-info to /home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages/swarm_control-0.0.0-py3.10.egg-info
+running install_scripts
+Installing aruco_tracker script to /home/ash/swarm_ws/install/swarm_control/lib/swarm_control
+Installing swarm_controller script to /home/ash/swarm_ws/install/swarm_control/lib/swarm_control
+Installing tracker script to /home/ash/swarm_ws/install/swarm_control/lib/swarm_control
+writing list of installed files to '/home/ash/swarm_ws/build/swarm_control/install.log'

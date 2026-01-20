@@ -1,0 +1,29 @@
+[0.796s] Invoking command in '/home/ash/swarm_ws/src/swarm_control': PYTHONPATH=/home/ash/swarm_ws/build/swarm_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/swarm_control build --build-base /home/ash/swarm_ws/build/swarm_control/build install --record /home/ash/swarm_ws/build/swarm_control/install.log --single-version-externally-managed install_data
+[1.104s] running egg_info
+[1.105s] writing ../../build/swarm_control/swarm_control.egg-info/PKG-INFO
+[1.106s] writing dependency_links to ../../build/swarm_control/swarm_control.egg-info/dependency_links.txt
+[1.106s] writing entry points to ../../build/swarm_control/swarm_control.egg-info/entry_points.txt
+[1.106s] writing requirements to ../../build/swarm_control/swarm_control.egg-info/requires.txt
+[1.106s] writing top-level names to ../../build/swarm_control/swarm_control.egg-info/top_level.txt
+[1.108s] reading manifest file '../../build/swarm_control/swarm_control.egg-info/SOURCES.txt'
+[1.110s] writing manifest file '../../build/swarm_control/swarm_control.egg-info/SOURCES.txt'
+[1.110s] running build
+[1.110s] running build_py
+[1.110s] running install
+[1.111s] running install_lib
+[1.112s] running install_data
+[1.112s] copying models/aruco_visual_marker_2_pad/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad
+[1.113s] copying models/aruco_visual_marker_2_pad/model.config -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad
+[1.113s] copying models/aruco_visual_marker_2_pad/materials/textures/marker2.png -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/textures
+[1.113s] copying models/aruco_visual_marker_2_pad/materials/scripts/aruco_visual_marker_1_marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/scripts
+[1.113s] copying models/aruco_visual_marker_2_pad/materials/scripts/marker.material -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_visual_marker_2_pad/materials/scripts
+[1.114s] copying models/aruco_bot_2/model.sdf -> /home/ash/swarm_ws/install/swarm_control/share/swarm_control/models/aruco_bot_2
+[1.114s] running install_egg_info
+[1.116s] removing '/home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages/swarm_control-0.0.0-py3.10.egg-info' (and everything under it)
+[1.117s] Copying ../../build/swarm_control/swarm_control.egg-info to /home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages/swarm_control-0.0.0-py3.10.egg-info
+[1.118s] running install_scripts
+[1.143s] Installing aruco_tracker script to /home/ash/swarm_ws/install/swarm_control/lib/swarm_control
+[1.144s] Installing swarm_controller script to /home/ash/swarm_ws/install/swarm_control/lib/swarm_control
+[1.144s] Installing tracker script to /home/ash/swarm_ws/install/swarm_control/lib/swarm_control
+[1.144s] writing list of installed files to '/home/ash/swarm_ws/build/swarm_control/install.log'
+[1.185s] Invoked command in '/home/ash/swarm_ws/src/swarm_control' returned '0': PYTHONPATH=/home/ash/swarm_ws/build/swarm_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ash/swarm_ws/install/swarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/swarm_control build --build-base /home/ash/swarm_ws/build/swarm_control/build install --record /home/ash/swarm_ws/build/swarm_control/install.log --single-version-externally-managed install_data

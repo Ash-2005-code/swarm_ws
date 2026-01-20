@@ -1,0 +1,13 @@
+material ArucoVisualMarker2/Standard
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture marker2.png
+      }
+    }
+  }
+}
