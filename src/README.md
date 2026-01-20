@@ -5,42 +5,58 @@
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Status](https://img.shields.io/badge/Status-Working-brightgreen)
 
-A centralized multi-robot coordination system developed in **ROS 2 Humble** that enables a swarm of autonomous agents (TurtleBot3) to form geometric shapes and dynamically morph between them (Triangle $\to$ Vertical Line).
+A centralized multi-robot coordination system developed in **ROS 2 Humble** that enables a swarm of autonomous agents (TurtleBot3) to form geometric shapes, avoid obstacles using DWA, and dynamically morph between formations (Triangle $\to$ Vertical Line $\to$ Horizontal Line).
 
 ## 📸 Project Demo
 
-### 1. The "God Eye" Perception
-The system simulates an overhead camera/LiDAR. The blue lines below show the **Synthetic Laser Scans** that are generated mathematically and injected into each robot to prevent collisions:
+### 1. Initial State (Spawn)
+The simulation begins with 3 TurtleBots spawned in random or pre-set positions, ready to receive formation commands.
 
-![Synthetic Sensors](media/Screenshot%20from%202026-01-17%2011-58-17.png)
+![Initial Spawn](media/home.png)
 
-### 2. Autonomous Formation
-Robots use these sensors to autonomously navigate and form a perfect Equilateral Triangle:
+### 2. The "God's Eye" AR Perception
+The system uses a custom **ArUco Tracker** node that acts as a global localization system. It visualizes the **Real-Time Position**, **Target Goals** (Red Crosses), and **Planned Trajectories** (Green Curves) in an Augmented Reality (AR) window.
 
-![Triangle Formation](media/Screenshot%20from%202026-01-17%2011-58-59.png)
+![ArUco Tracking](media/aruco.png)
 
-### 3. Precision Reporting
-Once the formation is complete, the system calculates the error for every robot and prints a "Final Report" to the terminal before morphing:
+### 3. DWA Path Planning & Obstacle Avoidance
+Robots utilize a **Dynamic Window Approach (DWA)** local planner to generate smooth, collision-free trajectories. They can autonomously navigate around static obstacles (boxes, cylinders) to reach their formation points.
 
-![Terminal Report](media/Screenshot%20from%202026-01-17%2011-59-35.png)
+![Triangle Formation](media/triangle.png)
+
+### 4. Dynamic Morphing
+The swarm supports dynamic reconfiguration. Once a shape is achieved (e.g., Triangle), the system verifies the error tolerance and automatically triggers a morph to the next shape (e.g., Vertical Line).
+
+**Vertical Formation:**
+![Vertical Line](media/vertical.png)
+
+**Horizontal Formation:**
+![Horizontal Line](media/horizontal.png)
+
+### 5. Precision Reporting
+A live terminal report logs the exact position error for every robot. The mission only proceeds if the swarm error is below the strict tolerance threshold (2cm).
+
+![Terminal Report](media/terminal.png)
 
 ## 🚀 Key Features
 
-* **Autonomous Shape Formation:** Robots autonomously calculate optimal assignments to form a **Triangle** and then morph into a **Vertical Line**.
-* **Centralized Perception ("God Eye"):** Utilizes a simulated overhead camera/LiDAR system to track global positions of all agents.
-* **Synthetic Sensor Injection:** Converts global perception data into **synthetic local LaserScan** messages for each robot, simulating onboard sensors without physical hardware.
-* **Dynamic Collision Avoidance:** Implements **Artificial Potential Fields (APF)** to generate repulsive forces between robots and obstacles in real-time.
+* **ArUco Localization:** Replaces noisy GPS/Odom with a precision computer vision system using OpenCV and ArUco markers.
+* **DWA Local Planner:** Implements a custom **Dynamic Window Approach** algorithm from scratch for smooth motion and obstacle avoidance.
+* **Smart Visualization:** Includes a lightweight Python visualizer (`aruco_tracker.py`) that draws robot IDs, guide lines, and predicted paths on the camera feed.
+* **Autonomous Morphing:** State machine logic handles the transition between different geometric configurations (Triangle, Line, Matrix).
+* **Gazebo Simulation:** Fully integrated with Gazebo Classic for physics-based testing.
 
 ## 📦 Prerequisites
 
 * **OS:** Ubuntu 22.04 LTS (Jammy Jellyfish)
 * **Framework:** ROS 2 Humble Hawksbill
 * **Simulation:** Gazebo Classic
+* **Libraries:** `opencv-python`, `scipy`, `numpy`
 
 ## 🔧 Installation & Setup
 
 ### 1. Install System Dependencies
-You must install the official TurtleBot3 simulation packages. This downloads the robot models to `/opt/ros/humble/share`.
+Install the official TurtleBot3 simulation packages and Python math libraries.
 
 ```bash
 sudo apt update
@@ -48,13 +64,11 @@ sudo apt install ros-humble-gazebo-ros-pkgs \
                  ros-humble-turtlebot3-gazebo \
                  ros-humble-turtlebot3-msgs \
                  ros-humble-turtlebot3-description
-pip3 install scipy numpy
+pip3 install scipy numpy opencv-python
 
-2. Configure Environment Variables (Crucial Step)
+2. Configure Environment Variables (Crucial)
 
-Since the robot models are installed in the system folder, you must export the model path so Gazebo can find the visual meshes (prevents the "Orange Screen" error).
-
-Run these commands (or add them to your ~/.bashrc):
+Export the model path so Gazebo can find the visual meshes. Add these lines to your ~/.bashrc:
 Bash
 
 export TURTLEBOT3_MODEL=waffle
@@ -76,31 +90,16 @@ colcon build
 source install/setup.bash
 
 ▶️ Usage
-Launch the Swarm
+1. Launch the Simulation
 
-This single launch file starts Gazebo, spawns 3 robots, and activates the control nodes.
+This starts Gazebo, spawns the robots, and loads the world with obstacles.
 Bash
 
-ros2 launch swarm_control swarm.launch.py
+ros2 launch swarm_control swarm_launch.py
 
-Simulation Phases
+2. Start the AR Visualizer
 
-    Spawn: 3 Robots appear in scattered positions.
+Open a new terminal to view the "God's Eye" tracker with trajectory lines.
+Bash
 
-    Triangle Formation: Robots autonomously navigate to form an Equilateral Triangle.
-
-    Report Generation: Upon success (Error < 2cm), a "Final Report" is logged to the terminal.
-
-    Morphing: The swarm automatically reconfigures into a Vertical Line.
-
-📊 Sample Output
-Plaintext
-
-============================================================
-FINAL REPORT: TRIANGLE (SUCCESS)
-============================================================
-[INFO] ID 1 | Target: (0.00, 1.20)  | Actual: (-0.00, 1.20) | Error: (0.00, 0.00)
-[INFO] ID 2 | Target: (-1.04, -0.6) | Actual: (-1.04, -0.6) | Error: (0.00, -0.00)
-[INFO] ID 3 | Target: (1.04, -0.6)  | Actual: (1.03, -0.6)  | Error: (-0.01, 0.00)
-============================================================
-MORPHING TO: VERTICAL LINE
+python3 ~/swarm_ws/src/swarm_control/scripts/aruco_tracker.py
